@@ -7,7 +7,7 @@ Components and Directives have Lifecycle Hooks.Components have more lifecycle ho
 * ngDoCheck
 * ngDestroy
 
-### Lifecycle Hooks Only in Components
+### Lifecycle Hooks Only in Components(Children Components)
 * ngAfterContentInit
 * ngAfterContentChecked
 * ngAfterViewInit
