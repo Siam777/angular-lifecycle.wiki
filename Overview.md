@@ -12,3 +12,6 @@ Components and Directives have Lifecycle Hooks.Components have more lifecycle ho
 * ngAfterContentChecked
 * ngAfterViewInit
 * ngAfterViewChecked 
+
+### Constructor
+Constructor is not a Lifecycle Hook. It's a typescript feature
