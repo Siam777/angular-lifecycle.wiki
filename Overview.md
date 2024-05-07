@@ -1,7 +1,7 @@
 ### Lifecycle Hooks
 Components and Directives have Lifecycle Hooks.Components have more lifecycle hooks than directives.
 
-### Common Lifecycle Hooks of Component and directives
+### Common Lifecycle Hooks of Component and Directives
 * ngOnInit
 * ngOnChanges
 * ngDoCheck
