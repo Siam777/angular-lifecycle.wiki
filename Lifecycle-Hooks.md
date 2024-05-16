@@ -44,9 +44,6 @@ ngOnInit will be invoked when the component has initialized. This hook will be c
      
    <figure><img src="https://github.com/Siam777/angular-lifecycle/assets/48563560/8f706c93-1a4b-42eb-bc49-01e2715db335"/></figure>
 
-   ![image](https://github.com/Siam777/angular-lifecycle/assets/48563560/8f706c93-1a4b-42eb-bc49-01e2715db335)
-   
-
-
+  
 ### ngOnDestroy
 ngOnDestroy will be called once just before the component is removed from the DOM
